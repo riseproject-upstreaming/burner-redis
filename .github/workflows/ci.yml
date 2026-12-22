@@ -85,10 +85,6 @@ jobs:
             target: aarch64
           - os: ubuntu-latest
             target: riscv64
-          - os: macos-15-intel
-            target: x86_64
-          - os: macos-15
-            target: aarch64
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
